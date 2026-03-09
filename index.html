@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MCQ Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+
+<h2>Simple MCQ Quiz</h2>
+
+<form id="quizForm">
+
+<div class="question">
+1. What does HTML stand for?
+</div>
+
+<label class="option">
+<input type="radio" name="q1" value="1"> Hyper Text Markup Language
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="0"> High Text Machine Language
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="0"> Hyper Tool Multi Language
+</label>
+
+
+<div class="question">
+2. Which is used for styling?
+</div>
+
+<label class="option">
+<input type="radio" name="q2" value="1"> CSS
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="0"> HTML
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="0"> Python
+</label>
+
+
+<div class="question">
+3. Which language is used for web logic?
+</div>
+
+<label class="option">
+<input type="radio" name="q3" value="1"> JavaScript
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="0"> CSS
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="0"> HTML
+</label>
+
+<!-- Submit Button -->
+<button type="button" onclick="checkResult()">Submit</button>
+
+<!-- Clear Button -->
+<button type="button" onclick="clearQuiz()" class="clear-btn">Clear</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+
+
+</script>
+
+</body>
+</html>
